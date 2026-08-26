@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ody - Salvapantallas TV Box</title>
+    <meta name="description" content="Salvapantallas interactivo para TV Box con Ody (Bulldog Francés), control de caducidad y renovación." />
+    <meta property="og:title" content="Ody - Salvapantallas TV Box" />
+    <meta property="og:description" content="Salvapantallas interactivo para TV Box con Ody (Bulldog Francés), control de caducidad y renovación." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      // Prevent browser from navigating to dropped files (which causes white screen reload)
+      window.addEventListener('dragover', function(e) {
+        e.preventDefault();
+        e.stopPropagation();
+        if (e.dataTransfer) e.dataTransfer.dropEffect = 'copy';
+      }, false);
+      window.addEventListener('drop', function(e) {
+        e.preventDefault();
+        e.stopPropagation();
+      }, false);
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

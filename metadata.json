@@ -1,0 +1,8 @@
+{
+  "name": "Intro Ody 1.0",
+  "description": "Consola Launcher y Tienda Cloud para TV Box y Móvil: gestión de suscripción Ody, subida de APKs a la nube, instalación directa en un clic y ejecución nativa de aplicaciones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
